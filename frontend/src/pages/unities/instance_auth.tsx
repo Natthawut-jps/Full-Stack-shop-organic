@@ -2,7 +2,7 @@ import axios from "axios";
 import { Cookies } from "react-cookie";
 const cookies = new Cookies();
 const instance_auth = axios.create({
-  baseURL: "http://api.shop.nps.rest/auth",
+  baseURL: "http://localhost:3001",
   timeout: 1000,
 });
 
@@ -36,7 +36,7 @@ try {
         if (_ur) {
           try {
             // const url_deploy = "https://api-shoporganic-ecommerce.onrender.com/refresh/r_auth";
-            const url_dev = "http://api.shop.nps.rest/refresh/r_auth";
+            const url_dev = "http://localhost:3001/refresh/r_auth";
             await axios({
               method: "post",
               url: url_dev,
