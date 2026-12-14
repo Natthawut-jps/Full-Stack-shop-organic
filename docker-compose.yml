@@ -34,6 +34,8 @@ services:
       dockerfile: ./Dockerfile
     networks:
       - product_network
+    ports:
+      - 3001:3001
   frontend:
     depends_on:
       backend:
