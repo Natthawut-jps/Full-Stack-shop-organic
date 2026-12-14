@@ -2,7 +2,7 @@ import axios from "axios";
 import { Cookies } from "react-cookie";
 const cookies = new Cookies();
 const instance_auth = axios.create({
-  baseURL: "http://localhost:3001",
+  baseURL: "http://localhost:3001/auth",
   timeout: 1000,
 });
 
