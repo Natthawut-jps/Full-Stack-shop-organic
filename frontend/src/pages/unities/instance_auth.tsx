@@ -50,12 +50,12 @@ try {
                 cookies.set("_ut", res.data._ut, {
                   expires: new Date(date.setMinutes(date.getMinutes() + 6)),
                   sameSite: "strict",
-                  domain: "shop.nps.rest",
+                  domain: "localhost",
                 });
                 cookies.set("_ur", res.data._ur, {
                   expires: new Date(date.setDate(date.getDate() + 15)),
                   sameSite: "strict",
-                  domain: "shop.nps.rest",
+                  domain: "localhost",
                 });
               }
             });
